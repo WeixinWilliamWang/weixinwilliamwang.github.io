@@ -22,7 +22,7 @@ redirect_from:
 
 I am Weixin Wang, a fourth year Ph.D. candidate in [**Prof. Pan Xu**](https://panxulab.github.io/)’s lab at Duke University. 
 
-My research centers on **Machine Learning**, with a focus on developing computationally and data-efficient algorithms that feature both strong empirical performance and rigorous theoretical guarantees. My core interests span **Reinforcement Learning (RL) Theory**, particularly *Thompson Sampling*, *Ensemble Sampling*, and other *Randomized Exploration methods* in RL. I also maintain broad interests in **Diffusion Models**, **Large Language Models (LLMs)**, **Robust RL**, **Artificial Intelligence**, and **High-Dimensional Statistics**.
+My research centers on **Machine Learning**, with a focus on developing computationally efficient and data-efficient algorithms with strong empirical performance and rigorous theoretical guarantees. My core interests span **Reinforcement Learning (RL)** and **Large Language Models (LLMs)**, especially randomized exploration in RL and inference-time scaling of LLMs. I am also interested in *diffusion models, robust RL, and high-dimensional statistics*.
 
 I am fortunate to collaborate with [Yu Yang](https://yangyu0879.github.io/), [Zhishuai Liu](https://zhishuailiu.github.io/) (lab members), [Wei Deng](https://www.weideng.org/), [Andrew Bennett](https://awbennett.net/), [Ruoxi Cheng](https://rosy0912.github.io/) and many other excellent researchers. 
 
@@ -43,7 +43,7 @@ I am fortunate to collaborate with [Yu Yang](https://yangyu0879.github.io/), [Zh
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div> -->
 <!-- <div class='paper-box-text' markdown="1"> -->
 
-- **Decoupled Marginal Sharpening for Training-Free Inference-Time Scaling**
+- **Decoupled Marginal Sharpening for Training-Free Inference-Time Scaling** [[Paper]](https://arxiv.org/abs/2610.20483)
   
   <p><b>Weixin Wang</b>, Wei Deng, Anderson Schneider, Yuriy Nevmyvaka, Pan Xu, Andrew Bennett</p>
 
@@ -54,7 +54,7 @@ I am fortunate to collaborate with [Yu Yang](https://yangyu0879.github.io/), [Zh
   
   <p><b>Weixin Wang<sup>*</sup></b>, Yu Yang<sup>*</sup>, Wei Deng, Pan Xu</p>
 
-  *Under review.*
+  *NeurIPS 2026 Workshop: Transitioning from Pre-Training to Post-Training.*
 
 - **Rethinking Langevin Thompson Sampling from A Stochastic Approximation Perspective** [[Paper]](https://arxiv.org/abs/2510.05023)
   
@@ -66,7 +66,7 @@ I am fortunate to collaborate with [Yu Yang](https://yangyu0879.github.io/), [Zh
   
   <p><b>Weixin Wang<sup>*</sup></b>, Yu Yang<sup>*</sup>, Pan Xu</p>
 
-  *Under review.*
+  *NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL).*
   
 - **Inverse Reinforcement Learning with Dynamic Reward Scaling for LLM Alignment** [[Paper]](https://arxiv.org/abs/2503.18991)
   

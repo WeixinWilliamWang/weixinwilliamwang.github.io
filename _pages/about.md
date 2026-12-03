@@ -28,7 +28,8 @@ I am fortunate to collaborate with [Yu Yang](https://yangyu0879.github.io/), [Zh
 
 <span id="news"></span>
 # 🔥 News 
-- *2026.6*: &nbsp; I will be joining **Morgan Stanley** in New York this summer as a Machine Learning Research Associate mentored by [Andrew Bennett](https://awbennett.net/)!
+- *2026.12*: &nbsp; I will attend NeurIPS 2026 at Sydney, Australia!
+- *2026.6*: &nbsp; I joined **Morgan Stanley** in New York this summer as a Machine Learning Research Associate mentored by [Andrew Bennett](https://awbennett.net/)!
 - *2026.1*: &nbsp;🎉🎉 Two papers are accepted to **ICLR 2026**!
 - *2025.12*: &nbsp; I attended NeurIPS 2025 at San Diego!
 - *2025.8*: &nbsp; I attended Princeton 2025 Machine Learning Theory Summer School!

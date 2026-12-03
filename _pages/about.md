@@ -34,7 +34,7 @@ I am fortunate to collaborate with [Yu Yang](https://yangyu0879.github.io/), [Zh
 - *2025.12*: &nbsp; I attended NeurIPS 2025 at San Diego!
 - *2025.8*: &nbsp; I attended Princeton 2025 Machine Learning Theory Summer School!
 - *2025.5*: &nbsp;🎉🎉 **Sample Complexity of Distributionally Robust Off-Dynamics Reinforcement Learning with Online Interaction** is accepted as [**Poster**](https://icml.cc/virtual/2025/poster/44017) to **ICML 2025**!
-- *2024.12*: &nbsp; I attended NeurIPS 2024 at Vancouver!
+- *2024.12*: &nbsp; I attended NeurIPS 2024 at Vancouver, Canada!
 - *2024.9*: &nbsp;🎉🎉 **Randomized Exploration in Cooperative Multi-agent Reinforcement Learning** is accepted as [**Poster**](https://nips.cc/virtual/2024/poster/96449) to **NeurIPS 2024**!
 <!-- - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
@@ -79,7 +79,7 @@ I am fortunate to collaborate with [Yu Yang](https://yangyu0879.github.io/), [Zh
   
   <p>Jiazheng Sun<sup>*</sup>, <b>Weixin Wang<sup>*</sup></b>, Pan Xu</p>
 
-  *Under review.*
+  *Transactions on Machine Learning Research (TMLR).*
 
 - **Breaking the Total Variance Barrier: Sharp Sample Complexity for Linear Heteroscedastic Bandits with Fixed Action Set**
   

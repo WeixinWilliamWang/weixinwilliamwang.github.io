@@ -28,17 +28,17 @@ I am fortunate to collaborate with [Yu Yang](https://yangyu0879.github.io/), [Zh
 
 <span id="news"></span>
 # 🔥 News 
-- *2026.12*: &nbsp;🎉🎉 **Inference-Time Alignment of Diffusion Models via Trust-Region Iterative Twisted Sequential Monte Carlo** is accepted to **ICLR 2027**!
-- *2026.12*: &nbsp;🎉🎉 **Provable Anytime Ensemble Sampling Algorithms in Nonlinear Contextual Bandits** is accepted to **Transactions on Machine Learning Research (TMLR)**!
+- *2026.12*: &nbsp;🎉🎉 Our paper **Inference-Time Alignment of Diffusion Models via Trust-Region Iterative Twisted Sequential Monte Carlo** is accepted to **ICLR 2027**!
+- *2026.12*: &nbsp;🎉🎉 Our paper **Provable Anytime Ensemble Sampling Algorithms in Nonlinear Contextual Bandits** is accepted to **Transactions on Machine Learning Research (TMLR)**!
 - *2026.12*: &nbsp; I attended NeurIPS 2026 at Sydney, Australia!
 - *2026.6*: &nbsp; I joined **Morgan Stanley** in New York this summer as a Machine Learning Research Associate mentored by [Andrew Bennett](https://awbennett.net/)!
-- *2026.5*: &nbsp;🎉🎉 **Near-Optimal Reinforcement Learning for Linear Distributionally Robust Markov Decision Processes** is accepted to **Reinforcement Learning Journal (RLJ)** and will be presented at **RLC 2026**!
-- *2026.1*: &nbsp;🎉🎉 Two papers, **Inverse Reinforcement Learning with Dynamic Reward Scaling for LLM Alignment** and **Breaking the Total Variance Barrier: Sharp Sample Complexity for Linear Heteroscedastic Bandits with Fixed Action Set**, are accepted to **ICLR 2026**!
+- *2026.5*: &nbsp;🎉🎉 Our paper **Near-Optimal Reinforcement Learning for Linear Distributionally Robust Markov Decision Processes** is accepted to **Reinforcement Learning Journal (RLJ)** and will be presented at **RLC 2026**!
+- *2026.1*: &nbsp;🎉🎉 Our two papers, **Inverse Reinforcement Learning with Dynamic Reward Scaling for LLM Alignment** and **Breaking the Total Variance Barrier: Sharp Sample Complexity for Linear Heteroscedastic Bandits with Fixed Action Set**, are accepted to **ICLR 2026**!
 - *2025.12*: &nbsp; I attended NeurIPS 2025 at San Diego!
 - *2025.8*: &nbsp; I attended Princeton 2025 Machine Learning Theory Summer School!
-- *2025.5*: &nbsp;🎉🎉 **Sample Complexity of Distributionally Robust Off-Dynamics Reinforcement Learning with Online Interaction** is accepted as [**Poster**](https://icml.cc/virtual/2025/poster/44017) to **ICML 2025**!
+- *2025.5*: &nbsp;🎉🎉 Our paper **Sample Complexity of Distributionally Robust Off-Dynamics Reinforcement Learning with Online Interaction** is accepted as [**Poster**](https://icml.cc/virtual/2025/poster/44017) to **ICML 2025**!
 - *2024.12*: &nbsp; I attended NeurIPS 2024 at Vancouver, Canada!
-- *2024.9*: &nbsp;🎉🎉 **Randomized Exploration in Cooperative Multi-agent Reinforcement Learning** is accepted as [**Poster**](https://nips.cc/virtual/2024/poster/96449) to **NeurIPS 2024**!
+- *2024.9*: &nbsp;🎉🎉 Our paper **Randomized Exploration in Cooperative Multi-agent Reinforcement Learning** is accepted as [**Poster**](https://nips.cc/virtual/2024/poster/96449) to **NeurIPS 2024**!
 <!-- - *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
 <span id="publications"></span>
